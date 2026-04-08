@@ -42,7 +42,7 @@ input[type="text"], input[type="number"] {
   caret-color: transparent;
 }
 
-input:focus {
+input[type="text"]:focus {
   outline: none;
   box-shadow: none;
 }
