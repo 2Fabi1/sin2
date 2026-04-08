@@ -63,7 +63,7 @@ function App() {
             <p>sin({angle}°)</p> <p>=</p> <SinInput value={angle} onCorrect={handleAdd} onWrong={handleReset} onTime={handleTime} />
         </div>
         <div style={{position: "absolute", left: "80%", top: "95%"}}>
-          Set the bound:<input type="slider" max="90" min="2" value="30" onChange={(e) => {setFree(e.target.value)}}></input>
+          Set the bound:<input type="range" max="90" min="2" value="30" onChange={(e) => {setFree(e.target.value)}}></input>
         </div>
       </div>
     );
