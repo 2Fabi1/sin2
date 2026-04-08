@@ -33,7 +33,7 @@ body {
   font-size: 28px;
   font-weight: 600;
 }
-input {
+input[type="text"], input[type="number"] {
   border: none;
   outline: none;
   background: transparent;
